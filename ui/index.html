@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src blob: data:">
+<title>Folio</title>
+<link rel="stylesheet" href="/style.css">
+<style id="style-css"></style>
+<style id="print-css"></style>
+</head>
+<body>
+<header id="top">
+  <nav id="menus"></nav>
+  <div id="name" title=""><span></span><i aria-label="Unsaved changes" hidden></i></div>
+  <div id="actions"></div>
+</header>
+<div id="bar" role="toolbar" aria-label="Formatting"></div>
+<div id="notice" role="status" hidden><p></p><button class="text">Got it</button></div>
+<main>
+  <div id="find" role="search" hidden></div>
+  <div id="scroll">
+    <div id="sheet">
+      <div id="pages" aria-hidden="true"></div>
+      <div id="editor" contenteditable="true" spellcheck="true" role="textbox" aria-multiline="true" aria-label="Document"></div>
+      <div id="frame" hidden><i></i></div>
+    </div>
+  </div>
+</main>
+<footer id="status"></footer>
+<div id="toast" role="status"></div>
+<script type="module" src="/app.js"></script>
+</body>
+</html>
